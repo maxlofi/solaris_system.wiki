@@ -5,4 +5,4 @@
 ## Exemple de sortie sur Solaris 10
 
 
-![script_exemple](http://pix.toile-libre.org/?img=1598829036.png)
+![script_exemple](http://pix.toile-libre.org/upload/original/1598829036.png)

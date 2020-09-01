@@ -5,8 +5,6 @@
 ## Exemple de sortie sur Solaris 10
 
 
-![script_exemple](http://pix.toile-libre.org/upload/original/1598829036.png)
-
 ```
 #Socle Naboo  . system boot Aug 14 00:12 -  - Fri Aug 14 21:16:49 CEST 2020
 [|||||||||||||||||||||||||||||  ] 99 %  % idle 
